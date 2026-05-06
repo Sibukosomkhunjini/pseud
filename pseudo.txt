@@ -1,0 +1,21 @@
+enter the positive number repeadly 
+when user enters zero
+determine the largest number entered
+
+
+request input from user 
+store input variable "first name"
+request the second input
+if the second input is equal to "first name
+print "hellow world"
+
+read arbitrary 
+input integers 
+output 
+return the arithmetic average 
+
+read x and y 
+s=x+y
+a=s/2
+p=XxY
+write sap
